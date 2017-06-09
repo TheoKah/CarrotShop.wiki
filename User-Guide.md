@@ -25,6 +25,8 @@ You will need 4 items before you can setup a shop:
 
 :+1: You can alternate chests and trapped chests as they will take less room
 
+:+1: Trade signs will work even with no economy plugin installed
+
 ## How to setup the sign
 
 ### For Buy and Sell signs
