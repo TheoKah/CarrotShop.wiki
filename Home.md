@@ -4,10 +4,10 @@ Here is the official wiki for the CarrotShop plugin. CarrotShop is a SignShop-li
 
 #### Summary
 
-* [User Guide]()
-* [Admin Guide]()
-* [Reports]()
-* [Permissions]()
+* [User Guide](https://github.com/TheoKah/CarrotShop/wiki/User-Guide)
+* [Admin Guide](https://github.com/TheoKah/CarrotShop/wiki/Admin-Guide)
+* [Reports](https://github.com/TheoKah/CarrotShop/wiki/Reports)
+* [Permissions](https://github.com/TheoKah/CarrotShop/wiki/Permissions)
 
 #### Useful links
 
