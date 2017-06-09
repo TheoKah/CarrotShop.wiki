@@ -1,8 +1,7 @@
 # CarrotShop Full Permissions list
 
 ## Those are the permissions are generally enough for players
-- `carrotshop.create`
-- `carrotshop.report.self`
+`carrotshop.create` & `carrotshop.report.self`
 
 ## Full permission list
 `carrotshop.create` create Buy, Sell and Trade signs
