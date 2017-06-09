@@ -43,3 +43,8 @@ You will need 4 items before you can setup a shop:
 ## Destroying a Shop
 
 You can destroy the shop breaking the sign or the chest. If you are in creative mode, you need to destroy it with bedrock
+
+## Hide chat messages when someone uses your shops
+
+You can toggle ON/OFF the messages with `/hideshopchat`.
+aliases: `shophide`, `carrothide`, `shide`, `chide`, `sh`, `ch`
