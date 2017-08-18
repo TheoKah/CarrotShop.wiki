@@ -6,7 +6,7 @@ One can generate a report for shops he owns using the `/carrotshopreport` comman
 - `carrotshopreport`
 - `shopreport`
 - `carrotreport`
-- `cr"`
+- `cr`
 - `sr`
 - `creport`
 - `sreport`
