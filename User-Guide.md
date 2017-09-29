@@ -73,7 +73,7 @@ There are 2 kinds of miscellaneous signs
 1. **Heal** Will heal a player
 2. **Bank** Will display the bank balance of the player
 
-:ok_hand: Bank signs are useful if you are using multiple currencies
+:+1: Bank signs are useful if you are using multiple currencies
 
 You will need 2 items before you can setup a misc sign:
 - some redstone dust
@@ -88,7 +88,7 @@ You will need 2 items before you can setup a misc sign:
 - 2nd & 3rd lines can be whatever you want.
 - 4th line **can** be the price for performing the action
 
-:+1: Bank signs are always free to use
+:ok_hand: Bank signs are always free to use
 
 ## Currencies
 
