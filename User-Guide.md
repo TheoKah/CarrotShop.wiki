@@ -40,6 +40,10 @@ You will need 4 items before you can setup a shop:
 - 1st line **must** be `[Trade]` (case insensitive)
 - 2nd, 3rd & 4th lines can be whatever you want.
 
+## Currencies
+
+If your server has multiple currencies and you have the correct permission, you can change your shop currency by clicking it with a stick
+
 ## Destroying a Shop
 
 You can destroy the shop breaking the sign or the chest. If you are in creative mode, you need to destroy it with bedrock
