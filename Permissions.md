@@ -38,3 +38,5 @@
 `carrotshop.admin.itrade` create iTrade signs
 
 `carrotshop.admin.heal` create Heal signs
+
+`carrotshop.config.currency` change default currency
