@@ -27,7 +27,7 @@ You will need 4 items before you can setup a shop:
 
 :exclamation: The shop will not work correctly with double chests
 
-:+1: You can alternate chests and trapped chests as they will take less room
+:+1: You can alternate chests and trapped chests as they won't connect and will take less room
 
 :ok_hand: Trade signs will work even with no economy plugin installed
 
@@ -50,6 +50,8 @@ There are 3 kinds of devices
 1. **DeviceOn** Allows other players to turn a lever on
 2. **DeviceOff** Allows other players to turn a lever off
 3. **Toggle** Allows other players to turn a lever on, then off again after 2 seconds
+
+:ok_hand: Device signs will work even with no economy plugin installed
 
 You will need 3 items before you can setup a device sign:
 - some redstone dust
