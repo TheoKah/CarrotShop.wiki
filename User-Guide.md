@@ -6,7 +6,6 @@ There are multiple types of signs
 2. **Devices** Allows players to trigger levers
 3. **Miscellaneous** Other kind of signs
 
-
 ## Shops
 
 There are 3 kinds of shops
