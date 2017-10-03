@@ -35,6 +35,12 @@
 
 `carrotshop.admin.isell` create iSell signs
 
+`carrotshop.admin.atrade` create aTrade signs
+
+`carrotshop.admin.abuy` create aBuy signs
+
+`carrotshop.admin.asell` create aSell signs
+
 `carrotshop.admin.itrade` create iTrade signs
 
 `carrotshop.admin.heal` create Heal signs
