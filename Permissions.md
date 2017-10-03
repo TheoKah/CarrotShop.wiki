@@ -41,6 +41,8 @@
 
 `carrotshop.admin.asell` create aSell signs
 
+`carrotshop.admin.atrade` create aTrade signs
+
 `carrotshop.admin.heal` create Heal signs
 
 `carrotshop.config.currency` change default currency
