@@ -8,8 +8,6 @@ One can generate a report for shops he owns using the `/carrotshopreport` comman
 - `carrotreport`
 - `cr`
 - `sr`
-- `creport`
-- `sreport`
 
 ### About the data
 Full shop logs is stored in the config folder on the server and is exported when a player types the command to a firebase database (Google) and will be deleted after 24h (each command generate a new report).
