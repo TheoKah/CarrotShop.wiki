@@ -6,6 +6,12 @@
 ### If you are using multiple currencies and want to allow your players to change the currency of their signs
 `carrotshop.setup.currency`
 
+### If you are using GriefPrevention and your players cannot use the shops
+`/cf interact-block-primary minecraft:wall_sign true`
+`/cf interact-block-primary minecraft:standing_sign true`
+`/cf interact-block-secondary minecraft:wall_sign true`
+`/cf interact-block-secondary minecraft:standing_sign true`
+
 ## Full permission list
 `carrotshop.create` create Buy, Sell and Trade signs
 
