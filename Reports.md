@@ -14,7 +14,7 @@ Full shop logs is stored in the config folder on the server and is exported when
 
 Exhaustive list of data exported:
 - Server MOTD
-- Server default currency details (symbol & name)
+- Server currencies details (symbol & name)
 - Shop owner username and UUID
 - Buyer username and UUID
 - Items names, quantity and price
