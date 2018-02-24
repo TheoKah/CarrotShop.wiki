@@ -95,6 +95,11 @@ You will need 2 items before you can setup a misc sign:
 
 If your server has multiple currencies and you have the correct permission, you can change your shop currency by clicking it with a stick
 
+## Use Shops
+
+Left-click a sign to have info about items involved
+Right-click a sign to perform the transaction
+
 ## Destroying a Shop
 
 You can destroy the shop breaking the sign or the chest. If you are in creative mode, you need to destroy it with bedrock
