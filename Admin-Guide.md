@@ -5,7 +5,7 @@ This guide is for server administrators that want to create shops that are not l
 The process is [exactly the same as for users](https://github.com/TheoKah/CarrotShop/wiki/User-Guide) except that:
 - you need to use `[aBuy]`, `[aSell]`, `[aTrade]`, `[aDeviceOn]`, `[aDeviceOff]` or `[aToggle]` on the 1st line of the sign for admin shops
 - you need to use `[iBuy]`, `[iSell]` or `[iTrade]` on the 1st line of the sign for infinite shops
-- You can destroy the chests after you setuped the infinite shops
+- You can destroy the chests after you setup the infinite shops
 
 Admin shops work the same as player shops except they are not linked to an account in the economy plugin. They still need items and chests.
 
