@@ -10,7 +10,9 @@ One can generate a report for shops he owns using the `/carrotshopreport` comman
 - `sr`
 
 ### About the data
-Full shop logs is stored in the config folder on the server and is exported when a player types the command to a firebase database (Google) and will be deleted after 24h (each command generate a new report).
+Full shop logs is stored in the config folder on the server and is exported when a player types the command.
+Prior v1.19, data was stored to a firebase database (Google) and was deleted after 24h.
+Since v1.19, data is stored to a semi-public database. Anyone can retrieve the data as long as they know the ID.
 
 Exhaustive list of data exported:
 - Server MOTD
@@ -20,3 +22,12 @@ Exhaustive list of data exported:
 - Items names, quantity and price
 - The 4 lines written on the signs and their location in world
 - Timestamps of transactions and report generation
+
+### About the report page
+Since v1.19, you can use the language file to redirect the players to your own report website.
+
+From this website, you can get raw report data as json using a simple GET request on `http://carrotshop.xyz/<ID>.json`
+
+Would you choose to make your own report page, please consider those points:
+- It would be nice of you to credit the CarrotShop project (ore / github / discord / whatever fits your community & design)
+- If you think your design deserve to replace the default one, do contact me on <https://discord.gg/3ZSt2cq> and I would be more than happy to improve the current one.
