@@ -11,8 +11,10 @@ One can generate a report for shops he owns using the `/carrotshopreport` comman
 
 ### About the data
 Full shop logs is stored in the config folder on the server and is exported when a player types the command.
-Prior v1.19, data was stored to a firebase database (Google) and was deleted after 24h.
-Since v1.19, data is stored to a semi-public database. Anyone can retrieve the data as long as they know the ID.
+
+Before v1.19, data was stored to a firebase database (Google) and was deleted after 24h.
+
+Since v1.19, data is stored to a semi-public database. Anyone can retrieve the data as long as they know the ID. Data is deleted after 2h.
 
 Exhaustive list of data exported:
 - Server MOTD
