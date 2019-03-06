@@ -51,6 +51,8 @@
 
 `carrotshop.admin.heal` create Heal signs
 
+`carrotshop.admin.cmd` create Cmd signs
+
 `carrotshop.config.currency` change default currency
 
 `carrotshop.config.reload` reload the config
