@@ -41,3 +41,4 @@ You can find the name of the file to edit in chat or in console after you punche
 Open the file with a text editor and add the command you want executed. One per line
 Type commands without `/` prefix, as you would do in console
 
+:ok_hand: You can use placeholders `%uuid%` and `%username%` in this file. Will be replaced by the player that triggered the sign before execution
