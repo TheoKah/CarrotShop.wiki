@@ -28,7 +28,7 @@ Exhaustive list of data exported:
 ### About the report page
 Since v1.19, you can use the language file to redirect the players to your own report website.
 
-From this website, you can get raw report data as json using a simple GET request on `http://carrotshop.xyz/<ID>.json`
+From this website, you can get raw report data as json using a simple GET request on `https://carrotshop.xyz/<ID>.json`
 
 Would you choose to make your own report page, please consider those points:
 - It would be nice of you to credit the CarrotShop project (ore / github / discord / whatever fits your community & design)
