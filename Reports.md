@@ -31,5 +31,5 @@ Since v1.19, you can use the language file to redirect the players to your own r
 From this website, you can get raw report data as json using a simple GET request on `https://carrotshop.xyz/<ID>.json`
 
 Would you choose to make your own report page, please consider those points:
-- It would be nice of you to credit the CarrotShop project (ore / github / discord / whatever fits your community & design)
+- It would be nice of you to credit the CarrotShop project (ore / github / discord / whatever fits your community & design) but I won't hunt you if you don't.
 - If you think your design deserve to replace the default one, do contact me on <https://discord.gg/3ZSt2cq> and I would be more than happy to improve the current one.
